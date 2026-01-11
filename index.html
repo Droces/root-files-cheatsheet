@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Web Dev Project Root Files Cheatsheet</title>
+    <style>
+        html, body {
+            height: 100%;
+        }
+        body {
+            margin: 0;
+            /* See https://modernfontstacks.com/ */
+            font-family: Seravek, 'Gill Sans Nova', Ubuntu, Calibri, 'DejaVu Sans', source-sans-pro, sans-serif;
+            font-weight: normal;
+            background: #191a1e;
+            background-image: linear-gradient( 109deg, #191a1e, #171d33, #191a1e);
+            color: #bdbdbd;
+        }
+        section {
+            width: 88%;
+            max-width: 50em;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        a {
+            color: inherit;
+            text-decoration-color: #ffffff42;
+        }
+        h1 {
+            font-weight: 900;
+            text-align: center;
+            font-size: 2.3em;
+            color: white;
+            margin-top: 4vw;
+            margin-bottom: 4vw;
+        }
+        table {}
+        td, th {
+            padding: 0.4rem 0.6rem;
+            border-bottom: solid 1px #ffffff0a;
+        }
+        th {
+            text-align: left;
+            color: white;
+            text-transform: uppercase;
+            font-size: 0.75em;
+            padding-bottom: 0.8rem;
+        }
+        td:first-child {
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <h1>Web Dev Project Root Files Cheatsheet</h1>
+
+        <table>
+            <thead>
+            <tr>
+                <th>File name</th>
+                <th>Description and use</th>
+                <th>Guide</th>
+            </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>README.md</td>
+                    <td>Introduces and explains a project; Contains information that is commonly required to understand what
+                        the project is about
+                    </td>
+                    <td><a href="https://www.makeareadme.com/">Make a README</a></td>
+                </tr>
+                <tr>
+                    <td>index.*</td>
+                    <td>Is the default HTML skeleton that should form the basis of all pages on the site</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>404.html</td>
+                    <td>Is the default "not found" error page</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>.editorconfig</td>
+                    <td>Helps maintain consistent coding styles for multiple developers working on the same project across
+                        various editors and IDEs
+                    </td>
+                    <td><a href="https://editorconfig.org/">EditorConfig</a></td>
+                </tr>
+                <tr>
+                    <td>.gitignore</td>
+                    <td>Instructs Git to ignored files that are usually build artifacts and machine generated files that can
+                        be derived from the repository source or should otherwise not be committed
+                    </td>
+                    <td><a href="https://www.atlassian.com/git/tutorials/saving-changes/gitignore">Atlassian</a></td>
+                </tr>
+                <tr>
+                    <td>.gitattributes</td>
+                    <td>Instructs Git how to handle specific files in the repository; It controls things like line endings,
+                        file types, merge behavior, custom diff tools, etc.
+                    </td>
+                    <td><a href="https://git-scm.com/book/en/v2/Customizing-Git-Git-Attributes">Git SCM</a></td>
+                </tr>
+                <tr>
+                    <td>.DS_Store</td>
+                    <td>Is a proprietary Mac OS system file that contains attributes about the folder it is in, such as
+                        folder view options, icon positions, and other visual information
+                    </td>
+                    <td><a href="https://en.wikipedia.org/wiki/.DS_Store">Wikipedia</a></td>
+                </tr>
+                <tr>
+                    <td>desktop.ini</td>
+                    <td>Is a proprietary Windows system file that contains configuration properties of the directory it is
+                        it, such as the icon for a folder
+                    </td>
+                    <td><a href="https://en.wikipedia.org/wiki/INI_file">Wikipedia</a></td>
+                </tr>
+                <tr>
+                    <td>favicon.ico</td>
+                    <td>Is a tiny icon included along with a website, which is displayed in places like the browser's
+                        address bar, page tabs and bookmarks menu
+                    </td>
+                    <td><a href="https://developer.mozilla.org/en-US/docs/Glossary/Favicon">MDN</a></td>
+                </tr>
+                <tr>
+                    <td>.env</td>
+                    <td>Is a zero-dependency module that loads environment variables from a .env file into process.env;
+                        Enables storing configuration separate from code
+                    </td>
+                    <td><a href="https://github.com/motdotla/dotenv">Dotenv</a></td>
+                </tr>
+                <tr>
+                    <td>*.env, .env.*</td>
+                    <td>Are environment-specific overrides of .env; E.g. for development, staging, production</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>example.env</td>
+                    <td>Is a template for the .env files, for developers to copy and then populate with secrets; Unlike .env
+                        files, example.env is typically included in the git repo
+                    </td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td>robots.txt</td>
+                    <td>Contains rules instructing web crawlers (including search engines and AI scrapers) which pages or
+                        sections of a site they should crawl and which to avoid
+                    </td>
+                    <td><a href="https://www.semrush.com/blog/beginners-guide-robots-txt/">Semrush</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+</body>
+</html>
